@@ -28,6 +28,18 @@
 
 * userId references **users** table
 
+## Images
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | int | not null, primary key |
+| spotId | int | not null, foreign key |
+| url | varchar | not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+
+* spotId references **spots** table
+
 ## Reviews
 
 | column name | data type | details |
@@ -40,18 +52,6 @@
 | updated_at | timestamp | not null |
 
 * userId references **users** table
-* spotId references **spots** table
-
-## Images
-
-| column name | data type | details |
-| ----------- | ----------- | ----------- |
-| id | int | not null, primary key |
-| spotId | int | not null, foreign key |
-| url | varchar | not null |
-| created_at | timestamp | not null |
-| updated_at | timestamp | not null |
-
 * spotId references **spots** table
 
 ## Bookings
