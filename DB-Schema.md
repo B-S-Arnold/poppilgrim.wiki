@@ -33,8 +33,8 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
-| userId | int | not null |
-| spotId | int | not null |
+| userId | int | not null, foreign key |
+| spotId | int | not null, foreign key |
 | review | text | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
@@ -47,7 +47,7 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
-| spotId | int | not null |
+| spotId | int | not null, foreign key |
 | url | varchar | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
@@ -59,8 +59,8 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
-| spotId | int | not null |
-| userId | int | not null |
+| spotId | int | not null, foreign key |
+| userId | int | not null, foreign key |
 | startDate | datetime | not null |
 | endDate | datetime | not null |
 | created_at | timestamp | not null |
