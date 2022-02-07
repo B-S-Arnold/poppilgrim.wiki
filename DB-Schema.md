@@ -3,7 +3,7 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
-| userName | varchar | not null |
+| userName | varchar | not null, unique |
 | email | varchar | not null, unique |
 | hashedPassword | varchar | not null |
 | created_at | timestamp | not null |
